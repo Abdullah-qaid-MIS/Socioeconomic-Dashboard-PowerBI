@@ -3,7 +3,7 @@
 # 📊 لوحة تحليل البيانات السكانية والاقتصادية في اليمن
 ### Yemen Demographics & Socioeconomic Dashboard
 
-![لوحة المعلومات السكانية والاقتصادية](copilot_image_1798826702564.png)
+![لوحة المعلومات السكانية والاقتصادية](Socioeconomic-Dashboard.png)
 
 `Microsoft Power BI` · `Data Analysis` · `Interactive Dashboard`
 
